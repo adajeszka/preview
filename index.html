@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Szkolenia z AI dla małych firm - AdMedia</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;display=swap">
+<link rel="stylesheet" href="styl-v3.css">
+</head>
+<body>
+
+<header class="pasek">
+  <div class="ramka pasek__w">
+    <a class="logo" href="#gora" aria-label="AdMedia, początek strony"><img src="img/logo-admedia.png" alt="AdMedia" width="640" height="204"></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#jak-pracuje">Jak pracuję</a>
+      <a href="#przyklady">Przykłady</a>
+      <a href="#moja-praca">Moja praca z AI</a>
+      <a href="#pakiety">Pakiety</a>
+      <a href="#o-mnie">O mnie</a>
+      <a href="#pytania">Pytania</a>
+    </nav>
+    <a class="przycisk" href="#kontakt">Kontakt</a>
+  </div>
+</header>
+
+<main>
+  <section class="otwarcie" id="gora">
+    <div class="ramka otwarcie__w">
+      <div class="otwarcie__tekst">
+        <h1><span>Na swojej pracy znasz się najlepiej.</span><span><span class="marker">Na marketingu nie musisz.</span></span></h1>
+        <p class="wstep">Pokażę Ci, jak z pomocą AI prowadzić promocję swojej firmy i szybciej załatwiać sprawy, które na co dzień zabierają Ci czas.</p>
+        <p>Napiszę kartę wiedzy o Twojej firmie i przygotuję na jej podstawie asystenta AI, który zna Twoją ofertę i sposób, w jaki rozmawiasz z klientami. Potem nauczę Cię z niego korzystać. Nie musisz uczyć się marketingu od podstaw ani brać sobie na głowę drugiego etatu.</p>
+        <div class="akcje">
+          <a class="przycisk" href="#pakiety">Zobacz pakiety</a>
+          <a class="link" href="#jak-pracuje">Jak pracuję</a>
+        </div>
+      </div>
+      <figure class="otwarcie__zdjecie">
+        <img src="img/ada-14.jpg" alt="Ada, właścicielka AdMedia, w jasnej marynarce" width="1100" height="1466">
+      </figure>
+    </div>
+  </section>
+
+  <div class="fakty">
+    <div class="ramka fakty__w">
+      <p class="fakty__dopisek">Wszyscy mają w tym miejscu liczby.<br>Ja mam tyle ciekawych, że nie wiem, które Ci podać.</p>
+      <ul>
+        <li><b>5</b><span>gleb we wpinanych butach na szosie</span></li>
+        <li><b>0</b><span>przecinków przed "i"</span></li>
+        <li><b>2</b><span>koty</span></li>
+        <li><b>412</b><span>gramów węglowodanów we wtorkowym menu</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="pas" id="sytuacje">
+    <div class="ramka sytuacje">
+      <h2 class="tytul">Może znasz którąś z <span class="marker">tych sytuacji?</span></h2>
+      <ul>
+        <li>Masz doświadczenie, klientów i dobrą ofertę, ale osoby, które jeszcze Cię nie znają, rzadko trafiają na informacje o Twojej firmie.</li>
+        <li>Chcesz publikować regularnie, ale kiedy siadasz do posta, nie wiesz, o czym napisać i jak pokazać swoją codzienną pracę, żeby zaciekawiła klientów.</li>
+        <li>Potrafisz obsługiwać Facebooka lub Instagrama, ale przygotowywanie treści zajmuje Ci za dużo czasu.</li>
+        <li>Co chwilę odpisujesz na podobne pytania klientów, przygotowujesz oferty i wiadomości do dostawców. Często piszesz prawie to samo od nowa.</li>
+        <li>Słyszysz z każdej strony, że AI ułatwia pracę, ale nie bardzo wiesz, jak wykorzystać je w swojej firmie.</li>
+      </ul>
+      <p class="wstep sytuacje__odp">Na rozmowie na start ustalimy, od którego kanału zaczynasz i co asystent od Ciebie przejmie.</p>
+    </div>
+  </section>
+
+  <section class="pas pas--kamien" id="przyklady">
+    <div class="ramka">
+      <div class="glowka"><h2 class="tytul">Przykłady z <span class="marker">różnych firm</span></h2></div>
+      <div class="czaty">
+        <div class="czaty__firmy" role="tablist" aria-label="Wybierz firmę">
+          <button class="firma" role="tab" id="t-kwiaciarnia" aria-controls="p-kwiaciarnia" aria-selected="true">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5v-9.5"/><path d="M12 12c-3 0-5-2.2-5-5.5V4l2.5 1.8L12 3l2.5 2.8L17 4v2.5c0 3.3-2 5.5-5 5.5z"/><path d="M12 18.5c-1.8-2-4.2-2.6-6-2.2.5 2.4 3 3.9 6 3.9"/></svg>
+            <span>Kwiaciarnia</span>
+          </button>
+          <button class="firma" role="tab" id="t-salon" aria-controls="p-salon" aria-selected="false" tabindex="-1">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><rect x="10" y="2.5" width="4" height="7" rx=".6"/><path d="M8.5 9.5h7l1.5 3v7.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 20v-7.5z"/><path d="M9.5 15.5h5"/></svg>
+            <span>Salon kosmetyczny</span>
+          </button>
+          <button class="firma" role="tab" id="t-warsztat" aria-controls="p-warsztat" aria-selected="false" tabindex="-1">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 16.5v-3.2l2-4.3A2 2 0 0 1 7.3 8h9.4a2 2 0 0 1 1.8 1l2 4.3v3.2"/><path d="M3.5 13.5h17"/><circle cx="7.5" cy="17" r="1.7"/><circle cx="16.5" cy="17" r="1.7"/></svg>
+            <span>Warsztat samochodowy</span>
+          </button>
+          <button class="firma" role="tab" id="t-sklep" aria-controls="p-sklep" aria-selected="false" tabindex="-1">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5h17a8.5 8.5 0 0 1-17 0z"/><path d="M9 20.5h6"/><path d="M12 19v1.5"/><path d="M8 7.5c0-1.2.8-1.8.8-3M12 7.5c0-1.2.8-1.8.8-3"/></svg>
+            <span>Mały sklep internetowy</span>
+          </button>
+        </div>
+
+        <div class="czat">
+          <div class="czat__pasek"><i></i><i></i><i></i></div>
+
+          <div class="czat__panel" role="tabpanel" id="p-kwiaciarnia" aria-labelledby="t-kwiaciarnia">
+            <p class="dymek">Daj mi pomysły na posty przed Dniem Matki</p>
+            <button class="zrzut" type="button" data-podglad="img/przyklady/kwiaciarnia-dzien-matki.jpg">
+              <img src="img/przyklady/kwiaciarnia-dzien-matki.jpg" alt="Rozmowa z asystentem kwiaciarni: trzy pomysły na posty przed Dniem Matki z opisem, jak zrobić zdjęcie" width="1296" height="628" loading="lazy">
+              <span class="zrzut__lupa">Powiększ</span>
+            </button>
+            <p class="czat__opis">To odpowiedź asystenta przykładowej kwiaciarni Pod Lipą. Ceny asystent pobrał z karty wiedzy o firmie. Terminu zamówień w niej nie było, więc nie zmyślił go, tylko dopytał. Wszystkich sytuacji nie da się przewidzieć, dlatego asystent wie, jak ma się zachować, gdy brakuje mu informacji.</p>
+            <p class="czat__link"><button class="link" type="button" data-podglad="img/przyklady/kwiaciarnia-opinia.jpg" data-alt="Rozmowa z asystentem kwiaciarni: opinia klientki o spóźnionej dostawie i gotowa odpowiedź podpisana Marta z Pod Lipą">Zobacz też odpowiedź na słabą opinię</button></p>
+          </div>
+
+          <div class="czat__panel" role="tabpanel" id="p-salon" aria-labelledby="t-salon" hidden>
+            <p class="dymek">Napisz wiadomość do klientki, która nie przyszła na wizytę</p>
+            <div class="odpowiedz" aria-label="Przykładowa odpowiedź asystenta">
+              <p>Dzień dobry Pani Kasiu, szkoda, że nie udało się dziś dotrzeć. Mam jeszcze wolne okienka w czwartek o 15:00 i w sobotę o 10:00. Który termin Pani pasuje?</p>
+              <p>Pozdrawiam, Ola</p>
+            </div>
+            <p class="czat__opis">Dostajesz krótką, uprzejmą wiadomość z propozycją nowego terminu. Asystent zwraca się do klientki tak jak Ty, bo ma w karcie wiedzy przykłady Twoich wiadomości.</p>
+          </div>
+
+          <div class="czat__panel" role="tabpanel" id="p-warsztat" aria-labelledby="t-warsztat" hidden>
+            <p class="dymek dymek--wklejka">"Czekałem na auto trzy dni dłużej, niż obiecaliście"</p>
+            <div class="odpowiedz" aria-label="Przykładowa odpowiedź asystenta">
+              <p>Dzień dobry, bardzo przepraszamy. Obiecaliśmy auto na konkretny dzień, a oddaliśmy je trzy dni później. To nasza wina, tak samo jak to, że nie zadzwoniliśmy od razu, kiedy było wiadomo o opóźnieniu. Rozumiemy Pana zdenerwowanie.</p>
+              <p>Prosimy o kontakt, bo chcielibyśmy porozmawiać i wyjaśnić, co się stało.</p>
+              <p>Tomek, Auto Serwis</p>
+            </div>
+            <p class="czat__opis">Wklejasz opinię (lub ustawiasz asystenta tak, żeby sam je pobierał) i dostajesz odpowiedź mającą spokojny i uprzejmy wydźwięk nawet jeśli w środku się gotujesz, bo opinia Cię dotknęła lub uważasz ją za niesprawiedliwą.</p>
+          </div>
+
+          <div class="czat__panel" role="tabpanel" id="p-sklep" aria-labelledby="t-sklep" hidden>
+            <div class="dymek dymek--zalacznik">
+              <span class="plik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5"/><path d="M8.5 12h7M8.5 15h7M8.5 18h4.5"/></svg>katalog-wiosna.xlsx</span>
+              <p>Uzupełnij ceny, wymiary i pojemność dla 10 nowych produktów</p>
+            </div>
+            <div class="odpowiedz" aria-label="Przykładowa odpowiedź asystenta">
+              <table class="odpowiedz__tabela">
+                <tr><th>Produkt</th><th>Wymiary</th><th>Pojemność</th><th>Cena</th></tr>
+                <tr><td>Misa Len</td><td>śr. 24 cm, wys. 9 cm</td><td>1,8 l</td><td>129 zł</td></tr>
+                <tr><td>Kubek Szron</td><td>śr. 8,5 cm, wys. 10 cm</td><td>350 ml</td><td>49 zł</td></tr>
+                <tr><td>Dzbanek Glina</td><td>śr. 12 cm, wys. 22 cm</td><td>1,2 l</td><td>159 zł</td></tr>
+                <tr><td colspan="4">i 7 kolejnych</td></tr>
+              </table>
+              <p>Przy talerzu Szron w katalogu nie ma średnicy. Podasz ją?</p>
+            </div>
+            <p class="czat__opis">Wgrywasz katalog i dostajesz ceny, wymiary i pojemność dziesięciu nowych naczyń, gotowe do wklejenia w sklepie. Nie przepisujesz ich ręcznie z katalogu, a kiedy czegoś w nim brakuje, asystent pyta, a nie zgaduje.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pas" id="roznica">
+    <div class="ramka">
+      <div class="glowka"><h2 class="tytul">Czym to się różni od <span class="marker">zwykłego czatu?</span></h2></div>
+      <div class="tabela-w">
+        <table class="tabela">
+          <thead>
+            <tr><th scope="col"><span class="sr">Co porównujemy</span></th><th scope="col">Zwykły czat</th><th scope="col">Twój asystent</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Co wie o Twojej firmie</th><td data-etykieta="Zwykły czat">Tyle, ile mu za każdym razem napiszesz</td><td data-etykieta="Twój asystent">Ofertę, ceny, godziny i to, jak mówisz do klientów. Bierze to z karty wiedzy, którą dla Ciebie piszę</td></tr>
+            <tr><th scope="row">Jak pisze</th><td data-etykieta="Zwykły czat">Poprawnie i podobnie jak u wszystkich</td><td data-etykieta="Twój asystent">Według zasad, które spisuję z Twoich wiadomości, bez słów, których nie używasz</td></tr>
+            <tr><th scope="row">Ceny i fakty</th><td data-etykieta="Zwykły czat">Może je zmyślić, jeśli ich nie podasz</td><td data-etykieta="Twój asystent">Bierze je z karty wiedzy.</td></tr>
+            <tr><th scope="row">Odpowiedź na opinię</th><td data-etykieta="Zwykły czat">Za każdym razem trochę inna</td><td data-etykieta="Twój asystent">W tonie, który razem ustalimy</td></tr>
+            <tr><th scope="row">Polecenie (prompt)</th><td data-etykieta="Zwykły czat">Piszesz je za każdym razem od zera</td><td data-etykieta="Twój asystent">Zaczynasz od jednego z pięciu gotowych poleceń (promptów)</td></tr>
+            <tr><th scope="row">Co zostaje u Ciebie</th><td data-etykieta="Zwykły czat">Historia rozmów</td><td data-etykieta="Twój asystent">Karta wiedzy jako osobny plik. Dasz ją nowej osobie w firmie albo wgrasz do innego narzędzia</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="pas pas--noc" id="jak-pracuje">
+    <div class="ramka">
+      <div class="glowka"><h2 class="tytul">Jak <span class="marker">pracuję</span></h2></div>
+      <div class="os">
+        <div class="krok">
+          <p class="krok__fakt">45&nbsp;min</p>
+          <span class="krok__kropka" aria-hidden="true"></span>
+          <h3>Poznaję Twoją firmę</h3>
+          <p>Zaczynamy od krótkiej ankiety i 45-minutowej rozmowy. Ustalamy, w czym asystent ma Ci pomagać: w promocji, w kontakcie z klientami albo w jednym i drugim. Spotykamy się wtedy, kiedy Tobie pasuje, także wieczorem albo w weekend.</p>
+        </div>
+        <div class="krok">
+          <p class="krok__fakt">Między spotkaniami</p>
+          <span class="krok__kropka" aria-hidden="true"></span>
+          <h3>Piszę kartę wiedzy i przygotowuję asystenta</h3>
+          <p>Z ankiety, rozmowy i Twoich wiadomości piszę kartę wiedzy o Twojej firmie: ofertę, ceny, najczęstsze pytania klientów i zasady, według których asystent ma pisać. Dostajesz ją przed szkoleniem do sprawdzenia, a potem jako osobny plik. Przygotowuję też instrukcję dla asystenta i plan działań: na cztery tygodnie w Dobrym starcie, dłuższy w wyższych pakietach.</p>
+        </div>
+        <div class="krok">
+          <p class="krok__fakt">90&nbsp;min</p>
+          <span class="krok__kropka" aria-hidden="true"></span>
+          <h3>Ćwiczymy na Twoim koncie</h3>
+          <p>Na spotkaniu online to Ty klikasz, a ja tłumaczę, co robimy i dlaczego. Wymaga to od Ciebie więcej wysiłku, niż gdybym ustawiła wszystko sama, ale potem zmienisz ceny albo dodasz usługę samodzielnie, bez płacenia mi za konsultację.</p>
+        </div>
+        <div class="krok">
+          <p class="krok__fakt">14-28&nbsp;dni</p>
+          <span class="krok__kropka" aria-hidden="true"></span>
+          <h3>Wysyłasz mi rozmowy, a ja poprawiam asystenta</h3>
+          <p>Dopiero w codziennej pracy widać, co asystent pisze dobrze, a co trzeba zmienić. Między 14. a 28. dniem po szkoleniu wysyłasz mi kilka rozmów, w których coś Ci nie pasowało. W ciągu 5&nbsp;dni roboczych odsyłam poprawioną instrukcję i kartę wiedzy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pas" id="moja-praca">
+    <div class="ramka glowka">
+      <div class="glowka__pelna">
+        <h2 class="tytul">Moja praca z AI</h2>
+        <p class="wstep" style="margin-top:.8rem">Wszystko poniżej zrobiłam z AI dla klientów albo dla siebie. Przy każdym przykładzie piszę, ile pracy mi to zdjęło i co z tego zrobisz sama w zwykłym czacie, bo część powstała w Claude Code, czyli w wersji Claude do pracy z plikami na komputerze.</p>
+      </div>
+    </div>
+
+    <div class="ramka">
+      <div class="spis-prac" role="tablist" aria-label="Wybierz przykład">
+        <button class="praca" role="tab" id="pt-1" aria-controls="pp-1" aria-selected="true"><b>01</b><span>Rolki z targów</span></button>
+        <button class="praca" role="tab" id="pt-2" aria-controls="pp-2" aria-selected="false" tabindex="-1"><b>02</b><span>Przebrania z AI</span></button>
+        <button class="praca" role="tab" id="pt-3" aria-controls="pp-3" aria-selected="false" tabindex="-1"><b>03</b><span>Zdjęcie z budowy</span></button>
+        <button class="praca" role="tab" id="pt-4" aria-controls="pp-4" aria-selected="false" tabindex="-1"><b>04</b><span>Grafiki w jednym stylu</span></button>
+        <button class="praca" role="tab" id="pt-5" aria-controls="pp-5" aria-selected="false" tabindex="-1"><b>05</b><span>Relacje w telefonie</span></button>
+        <button class="praca" role="tab" id="pt-6" aria-controls="pp-6" aria-selected="false" tabindex="-1"><b>06</b><span>Plan treningowy</span></button>
+      </div>
+
+      <div class="scena" id="karuzela">
+      <article class="realizacja" role="tabpanel" id="pp-1" aria-labelledby="pt-1">
+        <div class="realizacja__media">
+          <div class="rozbior">
+            <div class="rozbior__okladki">
+              <figure><img src="img/przyklady/feria-okladka-01.jpg" alt="Okładka rolki 1: Kamień, który daje ciepło" width="360" height="640" loading="lazy"><figcaption>1</figcaption></figure>
+              <figure><img src="img/przyklady/feria-okladka-03.jpg" alt="Okładka rolki 3: W kuchniach króluje kamień i spiek" width="360" height="640" loading="lazy"><figcaption>3</figcaption></figure>
+              <figure><img src="img/przyklady/feria-okladka-04.jpg" alt="Okładka rolki 4: To nie tylko trend: zaoblenia" width="360" height="640" loading="lazy"><figcaption>4</figcaption></figure>
+              <figure><img src="img/przyklady/feria-okladka-05.jpg" alt="Okładka rolki 5: Lampy z kamienia" width="360" height="640" loading="lazy"><figcaption>5</figcaption></figure>
+              <figure><img src="img/przyklady/feria-okladka-06.jpg" alt="Okładka rolki 6: Kamień i spiek to rzemiosło" width="360" height="640" loading="lazy"><figcaption>6</figcaption></figure>
+            </div>
+            <div class="os-nagrania" role="img" aria-label="Oś piętnastominutowego nagrania z zaznaczonymi fragmentami, z których powstało siedem rolek">
+              <div class="os-nagrania__pasek">
+              <span class="os-nagrania__odc" style="left:14.68%;width:4.08%"><b>1</b></span>
+              <span class="os-nagrania__odc" style="left:25.50%;width:3.09%"><b>2</b></span>
+              <span class="os-nagrania__odc" style="left:55.74%;width:2.65%"><b>3</b></span>
+              <span class="os-nagrania__odc" style="left:60.26%;width:1.43%"><b>3</b></span>
+              <span class="os-nagrania__odc" style="left:34.11%;width:2.32%"><b>4</b></span>
+              <span class="os-nagrania__odc" style="left:45.92%;width:1.88%"><b>4</b></span>
+              <span class="os-nagrania__odc" style="left:73.84%;width:2.76%"><b>5</b></span>
+              <span class="os-nagrania__odc" style="left:81.35%;width:1.77%"><b>5</b></span>
+              <span class="os-nagrania__odc" style="left:64.46%;width:3.64%"><b>6</b></span>
+              <span class="os-nagrania__odc" style="left:87.42%;width:2.10%"><b>7</b></span>
+              <span class="os-nagrania__odc" style="left:98.68%;width:1.21%"><b>7</b></span>
+              </div>
+              <div class="os-nagrania__skala"><span>0:00</span><span>15:06</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="realizacja__tekst">
+          <h3>15 min nagrania = 7 rolek</h3>
+          <p>Na targach Feria Habitat w Walencji nagrałam 15 min rozmowy o tym, co widać na stoiskach. Była zdecydowanie za długa do social mediów, więc oddałam ją Claude do ogarnięcia. Dźwięk spisał słowo po słowie przez program Whisper, przejrzał obraz i dał mi do zatwierdzenia listę fragmentów, które jego zdaniem warto wyciąć. Po moim "ok" zaczął montować. Wstawiał przebitki z moich zdjęć i filmów z targów, a kiedy czegoś brakowało, podpowiadał, czego poszukać w galerii. Zamiast przesłuchiwać kwadrans nagrania i szukać w nim dobrych kawałków, oceniałam gotowe wersje. Obok okładki rolek z serii, a pod nimi miejsca w nagraniu, z których je wycięłam.</p>
+          <p class="realizacja__ty">Dzięki takiemu rozwiązaniu nie musisz oglądać całości, żeby znaleźć dobre kawałki. Od Claude możesz dostać listę cięć do samodzielnego zmontowania lub (w przypadku płatnej wersji) gotowe rolki.</p>
+        <div class="karuzela-ster">
+          <button type="button" data-krok="-1" aria-label="Poprzedni przykład">&larr;</button>
+          <span class="licznik">1 / 6</span>
+          <button type="button" data-krok="1" aria-label="Następny przykład">&rarr;</button>
+        </div>
+        </div>
+      </article>
+
+      <article class="realizacja" role="tabpanel" id="pp-2" aria-labelledby="pt-2" hidden>
+        <div class="realizacja__media">
+          <video controls preload="none" playsinline poster="img/przyklady/rolka-przemiany-kadr.jpg" width="720" height="1280">
+            <source src="media/rolka-przemiany.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="realizacja__tekst">
+          <h3>Michał dotyka płyty i staje się mnichem</h3>
+          <p>Odtworzenie trendu. Michał dotyka kamiennych płyt i za każdym razem staje przy nich w innym przebraniu, od mnicha po Deadpoola. Przebrania to kadry zrobione w ChatGPT, ale nie robiłam ich ja&nbsp;- z Chatem łączył się Claude i to on wklejał prompty i odbierał gotowe grafiki, z których później korzystał. Wklejenie ich w nagranie, wyrównanie kolorów i muzykę również zrobił Claude.</p>
+        <div class="karuzela-ster">
+          <button type="button" data-krok="-1" aria-label="Poprzedni przykład">&larr;</button>
+          <span class="licznik">1 / 6</span>
+          <button type="button" data-krok="1" aria-label="Następny przykład">&rarr;</button>
+        </div>
+        </div>
+      </article>
+
+      <article class="realizacja" role="tabpanel" id="pp-3" aria-labelledby="pt-3" hidden>
+        <div class="realizacja__media">
+          <div class="galeria galeria--dwa">
+            <img src="img/przyklady/wyspa-przed.jpg" alt="Wyspa kuchenna z kamienia Patagonia, na podłodze kartony, folia i taśma" width="720" height="1280" loading="lazy">
+            <img src="img/przyklady/wyspa-po.jpg" alt="Ta sama wyspa na czystej podłodze z jasnego dębu w jodełkę" width="720" height="1280" loading="lazy">
+          </div>
+        </div>
+        <div class="realizacja__tekst">
+          <h3>Zdjęcie z budowy bez bałaganu na podłodze</h3>
+          <p>Wyspa gotowa, ale wokół leżały kartony, folia i taśma, a w ścianie zostały dziury po gniazdkach. Nową podłogę zrobił ChatGPT. Potem Claude wkleił na to zdjęcie z powrotem oryginalną wyspę, piksel w piksel. Bez tego trzeba by czekać na sprzątanie po ekipie i jechać na miejsce jeszcze raz.</p>
+          <p class="realizacja__ty">Przy zdjęciach produktu sprawdzaj, czy AI nie poprawiło przy okazji samego produktu, bo robi to bez pytania.</p>
+        <div class="karuzela-ster">
+          <button type="button" data-krok="-1" aria-label="Poprzedni przykład">&larr;</button>
+          <span class="licznik">1 / 6</span>
+          <button type="button" data-krok="1" aria-label="Następny przykład">&rarr;</button>
+        </div>
+        </div>
+      </article>
+
+      <article class="realizacja realizacja--grafiki" role="tabpanel" id="pp-4" aria-labelledby="pt-4" hidden>
+        <div class="realizacja__media">
+          <div class="tor">
+            <p class="tor__et" style="grid-column:1">Moje zdjęcia</p>
+            <p class="tor__et" style="grid-column:3">Skrypt</p>
+            <p class="tor__et" style="grid-column:5">Slajdy</p>
+            <img class="tor__zdj" style="grid-row:2" src="img/przyklady/wh-zdjecie-02.jpg" alt="Zdjęcie ze stoiska przed obróbką: płyta kamienia zawieszona jak obraz" width="480" height="640" loading="lazy">
+            <span class="tor__strz" style="grid-row:2;grid-column:2" aria-hidden="true">&rarr;</span>
+            <span class="tor__strz" style="grid-row:2;grid-column:4" aria-hidden="true">&rarr;</span>
+            <img class="tor__slajd" style="grid-row:2" src="img/przyklady/karuzela-wh-02.jpg" alt="Gotowy slajd: Nature is the artist" width="720" height="900" loading="lazy">
+            <img class="tor__zdj" style="grid-row:3" src="img/przyklady/wh-zdjecie-04.jpg" alt="Zdjęcie ze stoiska przed obróbką: podświetlona płyta Terre Crystal" width="480" height="640" loading="lazy">
+            <span class="tor__strz" style="grid-row:3;grid-column:2" aria-hidden="true">&rarr;</span>
+            <span class="tor__strz" style="grid-row:3;grid-column:4" aria-hidden="true">&rarr;</span>
+            <img class="tor__slajd" style="grid-row:3" src="img/przyklady/karuzela-wh-04.jpg" alt="Gotowy slajd: Prawdziwym artystą miała być natura, a nie my" width="720" height="900" loading="lazy">
+            <img class="tor__zdj" style="grid-row:4" src="img/przyklady/wh-zdjecie-08.jpg" alt="Zdjęcie ze stoiska przed obróbką: płyty kamienia na ścianie galerii" width="480" height="640" loading="lazy">
+            <span class="tor__strz" style="grid-row:4;grid-column:2" aria-hidden="true">&rarr;</span>
+            <span class="tor__strz" style="grid-row:4;grid-column:4" aria-hidden="true">&rarr;</span>
+            <img class="tor__slajd" style="grid-row:4" src="img/przyklady/karuzela-wh-08.jpg" alt="Gotowy slajd: do naszych domów, z logo Iberapolu" width="720" height="900" loading="lazy">
+            <div class="tor__skrypt">
+              <div class="tor__wzory">
+                <img src="img/przyklady/wzor-okladka-ukruszyc.jpg" alt="Okładka rolki: Czy można ukruszyć blat z konglomeratu?" width="360" height="640" loading="lazy">
+                <img src="img/przyklady/wzor-okladka-kuchnia-zewnetrzna.jpg" alt="Okładka rolki: Kuchnia zewnętrzna, jaki materiał wybrać?" width="360" height="640" loading="lazy">
+                <img src="img/przyklady/wzor-okladka-santamargherita.jpg" alt="Okładka rolki: Konglomeraty Santamargherita" width="360" height="640" loading="lazy">
+                <img src="img/przyklady/wzor-okladka-patagonia.jpg" alt="Okładka rolki: Stół konferencyjny Patagonia" width="360" height="640" loading="lazy">
+              </div>
+              <p>Zrobiony raz, na wzorze moich okładek rolek</p>
+            </div>
+          </div>
+        </div>
+        <div class="realizacja__tekst">
+          <h3>Grafiki w jednym stylu</h3>
+          <p>Karuzela o stoisku Iberapolu na targach Warsaw Home ma ten sam styl co okładki moich rolek. Skrypt zrobiłam pokazując Claude swoje okładki i opisując, jak je składam, jaka jest czcionka, ustawienia, efekty itp., a on zapisał to jako moje własne narzędzie do grafik. Przy każdej kolejnej karuzeli daję mu tylko zdjęcia. Historię i teksty na slajdy układamy razem, a skrypt składa gotowe grafiki. Nie ustawiam ręcznie każdego napisu, tylko wybieram kadry i poprawiam teksty.</p>
+        <div class="karuzela-ster">
+          <button type="button" data-krok="-1" aria-label="Poprzedni przykład">&larr;</button>
+          <span class="licznik">1 / 6</span>
+          <button type="button" data-krok="1" aria-label="Następny przykład">&rarr;</button>
+        </div>
+        </div>
+      </article>
+
+      <article class="realizacja" role="tabpanel" id="pp-5" aria-labelledby="pt-5" hidden>
+        <div class="realizacja__media">
+          <img class="pion" src="img/przyklady/przypomnienia-iphone.jpg" alt="Lista Przypomnień w iPhonie z zaplanowanymi relacjami kwiaciarni, każda z typem, przebiegiem i naklejką" width="700" height="1520" loading="lazy" style="object-position:50% 0;background:#fff">
+        </div>
+        <div class="realizacja__tekst">
+          <h3>Relacje, o których przypomina telefon</h3>
+          <p>Relacje dla klientów planuję w tym samym arkuszu co posty. Mały program, który napisałam z Claude, czyta z arkusza, co i kiedy ma pójść w relacjach. Potem wstawia to do Przypomnień w iPhonie, z typem relacji, przebiegiem i naklejką. W dniu publikacji telefon sam mi przypomina, co wrzucić, więc nie przepisuję planu do kalendarza i nie otwieram rano arkusza. Na zrzucie jest przykład dla wymyślonej kwiaciarni.</p>
+        <div class="karuzela-ster">
+          <button type="button" data-krok="-1" aria-label="Poprzedni przykład">&larr;</button>
+          <span class="licznik">1 / 6</span>
+          <button type="button" data-krok="1" aria-label="Następny przykład">&rarr;</button>
+        </div>
+        </div>
+      </article>
+
+      <article class="realizacja" role="tabpanel" id="pp-6" aria-labelledby="pt-6" hidden>
+        <div class="realizacja__media">
+          <div class="plan-tydzien">
+            <p class="plan-tydzien__dzien">Wtorek 8.12</p>
+            <p>Bieg 60 min: 20' spokojnie, 6×4' na RPE 7 z minutą truchtu, 10' spokojnie. Warunek rano: tętno spoczynkowe poniżej 59, nogi nie ciężkie, piszczel najwyżej 2/10.</p>
+            <p>Siłownia ok. 13:00, 50 min. Przed nią pełny posiłek: 2 bułki z twarogiem i dżemem, 84 g węglowodanów.</p>
+            <p><a class="link" href="tydzien-treningowy.html">Zobacz cały tydzień</a></p>
+          </div>
+        </div>
+        <div class="realizacja__tekst">
+          <h3>Plan treningowy od zespołu ekspertów</h3>
+          <p>Biegam od jedenastu lat i obecnie przygotowuję się do półmaratonu. W Claude mam projekt, który nazwałam Sportowy Mutant. W jego wiedzy są ściągi z wywiadów i tekstów trenera biegania, trenera kolarstwa, trenera przygotowania motorycznego i dwóch dietetyczek sportowych, mój profil i dane z zegarka. Co niedzielę układa mi plan na tydzień: biegi, siłownię i rower z tempem, mocą oraz wskazówki odnośnie jedzenia wraz z makro przy każdym posiłku. Bierze pod uwagę moją starą kontuzję kości piszczelowej, poranne tętno i HRV, a przy każdej decyzji pisze, który ekspert ją podjął. Sama musiałabym przeczytać i pogodzić rady pięciu osób, a tak w niedzielę dostaję gotowy plan i tylko go sprawdzam. ;)</p>
+          <p class="realizacja__ty">Twój asystent działa na tej samej zasadzie: projekt, wiedza w plikach i instrukcja. Zamiast trenerów są w nim Twoja oferta i Twoje wiadomości, więc nie tłumaczysz mu w każdej rozmowie od nowa, czym się zajmujesz.</p>
+        <div class="karuzela-ster">
+          <button type="button" data-krok="-1" aria-label="Poprzedni przykład">&larr;</button>
+          <span class="licznik">1 / 6</span>
+          <button type="button" data-krok="1" aria-label="Następny przykład">&rarr;</button>
+        </div>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pas pas--kamien" id="pakiety">
+    <div class="ramka">
+      <div class="glowka duch" data-duch="Pakiety"><h2 class="tytul">Pakiety</h2></div>
+      <div class="pakiety">
+        <article class="pakiet">
+          <h3>Dobry start</h3>
+          <p class="cena">1990&nbsp;<small>zł</small></p>
+          <div>
+            <p style="margin-bottom:1rem">Nauczysz się pracować z asystentem AI przygotowanym dla Twojej firmy: w promocji, w kontakcie z klientami albo w obu. Online, jedna osoba.</p>
+            <ul class="kreski">
+              <li>Ankieta i 45-minutowa rozmowa na start</li>
+              <li>Karta wiedzy o Twojej firmie, także jako osobny plik</li>
+              <li>Asystent AI na Twoim koncie</li>
+              <li>Pięć gotowych poleceń do Twoich zadań</li>
+              <li>Ściąga z planem na cztery tygodnie dla jednego kanału</li>
+              <li>Szkolenie online, 90&nbsp;minut</li>
+              <li>Poprawka asystenta na podstawie Twoich pierwszych rozmów</li>
+            </ul>
+          </div>
+          <div class="pakiet__dol">
+            <a class="przycisk" href="#kontakt" data-pakiet="Dobry start">Chcę zacząć</a>
+            <a class="link" href="dobry-start-v2.html">Szczegóły pakietu</a>
+          </div>
+        </article>
+        <article class="pakiet">
+          <h3>Pakiet 2</h3>
+          <p class="cena">3390&nbsp;<small>zł</small></p>
+          <div>
+            <p style="margin-bottom:1rem">Wszystko z Dobrego startu, a do tego drugi kanał i automatyczne odpowiedzi w Messengerze i na Instagramie na stałe pytania klientów (godziny, dojazd, cennik). Online, do dwóch osób.</p>
+            <ul class="kreski">
+              <li>Wszystko z Dobrego startu</li>
+              <li>Drugi kanał i plan tematów na osiem tygodni</li>
+              <li>Automatyczne odpowiedzi na stałe pytania w Messengerze i na Instagramie</li>
+              <li>Planowanie postów z wyprzedzeniem</li>
+              <li>Gotowa prośba o opinię w Google</li>
+              <li>Do dwóch osób z firmy</li>
+              <li>Spotkanie kontrolne po około 6&nbsp;tygodniach</li>
+            </ul>
+          </div>
+          <div class="pakiet__dol">
+            <a class="przycisk" href="#kontakt" data-pakiet="Pakiet 2">Chcę zacząć</a>
+            <span class="link" aria-hidden="true" style="visibility:hidden;background:none">Szczegóły pakietu</span>
+          </div>
+        </article>
+        <article class="pakiet">
+          <h3>Pakiet 3</h3>
+          <p class="cena">7790&nbsp;<small>zł</small></p>
+          <div>
+            <p style="margin-bottom:1rem">Wszystko z Pakietu 2, a do tego trzy godziny nauki nagrywania i montażu u Ciebie oraz trzy spotkania online po 45&nbsp;minut w ciągu trzech miesięcy od szkolenia. Do trzech osób, jedna wizyta u Ciebie, reszta online.</p>
+            <ul class="kreski">
+              <li>Wszystko z Pakietu 2</li>
+              <li>Nauka nagrywania i montażu u Ciebie, trzy godziny</li>
+              <li>Mini-audyt profili i strony: do dziesięciu poprawek</li>
+              <li>Drugi asystent do kontaktu z klientami</li>
+              <li>Do trzech osób i plan na kwartał</li>
+              <li>Trzy spotkania online po 45&nbsp;minut w ciągu trzech miesięcy</li>
+            </ul>
+          </div>
+          <div class="pakiet__dol">
+            <a class="przycisk" href="#kontakt" data-pakiet="Pakiet 3">Chcę zacząć</a>
+            <span class="link" aria-hidden="true" style="visibility:hidden;background:none">Szczegóły pakietu</span>
+          </div>
+        </article>
+      </div>
+      <div class="pod-pakietami">
+        <p class="pod-pakietami__pelne">Dojazd w cenie do 100&nbsp;km od Warszawy albo do 50&nbsp;km od Chojnic. Plan Claude Pro na pierwszy miesiąc opłacasz osobno dla jednej osoby, obecnie 89&nbsp;zł.</p>
+        <p>Masz już Dobry start albo Pakiet 2? Naukę nagrywania i montażu u Ciebie możesz dokupić osobno: 1490&nbsp;zł plus dojazd z Warszawy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pas" id="o-mnie">
+    <div class="ramka o-mnie">
+      <figure>
+        <img src="img/ada-13.jpg" alt="Ada, uśmiechnięta, w jasnej marynarce" width="900" height="1124" loading="lazy">
+      </figure>
+      <div class="o-mnie__tekst">
+        <h2 class="tytul">Poznaj <span class="marker">mnie</span></h2>
+        <p class="wstep">Jestem Ada, z wykształcenia dziennikarka. W AdMedia zajmuję się marketingiem firm: prowadzę social media i kampanie reklamowe, robię audyty stron i plany komunikacji.</p>
+        <p>Na co dzień pracuję przy tym z asystentami AI. Wiem więc, przy których zadaniach naprawdę oszczędzają czas, a przy których szybciej napisać tekst od zera, niż poprawiać to, co wymyśliła AI. Szkolenia to nowość w mojej ofercie, więc nie będę udawać, że mam za sobą setki wdrożeń.</p>
+        <p>Zrobiłam wiele audytów stron, codziennie czytam setki postów i oglądam setki grafik. Dlatego od razu widzę, co napisała albo wygenerowała AI: powtarzalne zwroty, ogólniki i zdania, z których nic nie wynika. Pilnuję tego u siebie i według tych samych zasad ustawię Twojego asystenta.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pas pas--kamien" id="pytania">
+    <div class="ramka">
+      <div class="glowka"><h2 class="tytul">Najczęstsze pytania</h2></div>
+      <div class="pytania">
+        <details>
+          <summary>Nie znam AI. Czy sobie poradzę?</summary>
+          <p>Tak, zaczniemy od podstaw. Podczas spotkania samodzielnie wykonasz najważniejsze czynności pod moim okiem. Potrzebujesz podstawowej obsługi komputera i internetu.</p>
+        </details>
+        <details>
+          <summary>Czy muszę opłacać dodatkowe programy?</summary>
+          <p>Na pierwszy miesiąc tak: potrzebny jest plan Claude Pro. Kosztuje obecnie 89&nbsp;zł miesięcznie i nie wchodzi w cenę mojej usługi. Na darmowym koncie limit wiadomości potrafi skończyć się w połowie ćwiczeń, a na szkoleniu chcemy tego uniknąć. Po miesiącu decydujesz, czy zostajesz przy Pro. Polecam zostać, bo limity są kilka razy wyższe, a do dyspozycji masz mocniejsze modele. Asystent działa też na darmowym koncie, tylko czasem limit przerwie Ci pracę i trzeba będzie odczekać.</p>
+        </details>
+        <details>
+          <summary>Dlaczego Claude, a nie ChatGPT?</summary>
+          <p>Bo na Claude pracuję codziennie przy projektach moich klientów i mogę Ci pokazać rzeczy, które sama sprawdziłam. Nie ma w nim reklam, także w darmowej wersji. Jeśli płacisz już za ChatGPT i nie chcesz zmieniać narzędzia, napisz do mnie przed zakupem. Kartę wiedzy dostajesz jako osobny plik, więc skorzystasz z niej także tam.</p>
+        </details>
+        <details>
+          <summary>Co z danymi moich klientów?</summary>
+          <p>Pokażę Ci, które ustawienie prywatności wyłączyć, żeby Twoje rozmowy nie trafiały do trenowania modeli. Nauczę Cię też usuwać dane klientów przed wklejeniem: "Pani K." zamiast imienia i nazwiska, bez numeru telefonu i adresu. Asystent dostanie zasadę, żeby przypominał Ci o tym, ale zrobi to dopiero po wklejeniu, dlatego liczy się nawyk.</p>
+        </details>
+        <details>
+          <summary>Nie możesz po prostu ustawić wszystkiego za mnie?</summary>
+          <p>Mogłabym, ale wtedy każda zmiana cen czy nowa usługa wymagałaby mojej pomocy. Dlatego materiały przygotowuję ja, a ustawiamy je razem na Twoim koncie. Po szkoleniu poprawisz asystenta samodzielnie, także wtedy, gdy w firmie zmieni się coś, czego nie dało się przewidzieć na początku.</p>
+        </details>
+        <details>
+          <summary>Czy będę mieć czas, żeby z tego korzystać?</summary>
+          <p>Nie musisz publikować codziennie. Jeśli na promocję masz tylko kilka godzin w miesiącu, ułożymy plan, który się w nich zmieści.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="pas pas--noc" id="kontakt">
+    <div class="ramka kontakt">
+      <div class="kontakt__tekst">
+        <h2 class="tytul"><span class="marker">Kontakt</span></h2>
+        <p class="wstep">Napisz, który pakiet Cię interesuje, albo po prostu zadaj pytanie.</p>
+        <p>Odpowiadam w ciągu 2 dni roboczych.</p>
+        <p>E-mail: <a class="mail" href="mailto:ada@admedia.marketing">ada@admedia.marketing</a></p>
+        <div class="magnes">
+          <h3>Nie wiesz jeszcze, czy to dla Ciebie?</h3>
+          <p>Zacznij od darmowej instrukcji "Skrzynka, która odpowiada za Ciebie". Krok po kroku ustawisz automatyczne odpowiedzi w Messengerze i na Instagramie, a AI pomoże Ci napisać ich treść.</p>
+          <p><span class="link-wylaczony">Odbierz instrukcję</span></p>
+        </div>
+      </div>
+      <form class="formularz" id="formularz" novalidate>
+        <div class="pole">
+          <label for="imie">Imię</label>
+          <input id="imie" name="imie" type="text" autocomplete="given-name">
+        </div>
+        <div class="pole">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email">
+        </div>
+        <div class="pole pelne">
+          <label for="pakiet">Pakiet</label>
+          <select id="pakiet" name="pakiet">
+            <option>Jeszcze nie wiem</option>
+            <option>Dobry start</option>
+            <option>Pakiet 2</option>
+            <option>Pakiet 3</option>
+          </select>
+        </div>
+        <div class="pole pelne">
+          <label for="wiadomosc">Wiadomość</label>
+          <textarea id="wiadomosc" name="wiadomosc"></textarea>
+        </div>
+        <button class="przycisk przycisk--jasny" type="submit">Wyślij</button>
+        <p class="status pelne" id="status" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="stopka">
+  <div class="ramka stopka__w">
+    <img src="img/logo-admedia.png" alt="AdMedia" width="640" height="204" loading="lazy">
+    <p>AdMedia, Adrianna Jeszka, NIP 5552130909, ul. Młodzieżowa 13/74, 89-600 Chojnice</p>
+    <ul>
+      <li><a href="#kontakt">Kontakt</a></li>
+      <li><span class="link-wylaczony">Warunki współpracy</span></li>
+      <li><span class="link-wylaczony">Polityka prywatności</span></li>
+    </ul>
+  </div>
+</footer>
+
+<dialog class="podglad" id="podglad" aria-label="Powiększony zrzut ekranu">
+  <img id="podglad-img" src="" alt="">
+  <button class="przycisk" type="button" id="zamknij">Zamknij</button>
+</dialog>
+
+
+<script>
+(function () {
+  // Bez pojedynczych liter na końcu wiersza
+  var tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), n;
+  while ((n = tw.nextNode())) {
+    if (n.parentElement.closest("script, style")) continue;
+    var t = n.nodeValue;
+    for (var k = 0; k < 2; k++) t = t.replace(/(^|[\s("])([aiouwzAIOUWZ]) /g, "$1$2\u00a0");
+    n.nodeValue = t;
+  }
+
+  // Moja praca z AI: jedna realizacja naraz
+  var prace = Array.prototype.slice.call(document.querySelectorAll(".praca"));
+  function pokazPrace(i, fokus) {
+    i = (i + prace.length) % prace.length;
+    prace.forEach(function (x, j) {
+      var on = j === i;
+      x.setAttribute("aria-selected", String(on)); x.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(x.getAttribute("aria-controls"));
+      panel.hidden = !on;
+      if (!on) panel.querySelectorAll("video").forEach(function (v) { v.pause(); });
+    });
+    document.querySelectorAll(".licznik").forEach(function (l) { l.textContent = (i + 1) + " / " + prace.length; });
+    if (fokus) prace[i].focus();
+  }
+  function biezacaPraca() { return prace.findIndex(function (x) { return x.getAttribute("aria-selected") === "true"; }); }
+  prace.forEach(function (x, i) {
+    x.addEventListener("click", function () { pokazPrace(i); });
+    x.addEventListener("keydown", function (e) {
+      var k = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (k) { e.preventDefault(); pokazPrace(i + k, true); }
+    });
+  });
+  document.querySelectorAll("[data-krok]").forEach(function (b) {
+    b.addEventListener("click", function () { pokazPrace(biezacaPraca() + Number(b.dataset.krok)); });
+  });
+
+  // Zakładki z przykładami
+  var zakl = Array.prototype.slice.call(document.querySelectorAll(".firma"));
+  function pokaz(z) {
+    zakl.forEach(function (x) {
+      var on = x === z;
+      x.setAttribute("aria-selected", String(on)); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+    });
+  }
+  zakl.forEach(function (z, i) {
+    z.addEventListener("click", function () { pokaz(z); });
+    z.addEventListener("keydown", function (e) {
+      var k = e.key === "ArrowDown" || e.key === "ArrowRight" ? 1 : e.key === "ArrowUp" || e.key === "ArrowLeft" ? -1 : 0;
+      if (k) { e.preventDefault(); var n = zakl[(i + k + zakl.length) % zakl.length]; pokaz(n); n.focus(); }
+    });
+  });
+
+  // Powiększanie zrzutów
+  var okno = document.getElementById("podglad"), obraz = document.getElementById("podglad-img");
+  document.querySelectorAll("[data-podglad]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      obraz.src = b.dataset.podglad; obraz.alt = b.dataset.alt || b.querySelector("img").alt;
+      if (okno.showModal) okno.showModal();
+    });
+  });
+  document.getElementById("zamknij").addEventListener("click", function () { okno.close(); });
+  okno.addEventListener("click", function (e) { if (e.target === okno) okno.close(); });
+
+  // Pakiet w formularzu i formularz makiety
+  document.querySelectorAll("[data-pakiet]").forEach(function (a) {
+    a.addEventListener("click", function () { document.getElementById("pakiet").value = a.dataset.pakiet; });
+  });
+  document.getElementById("formularz").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var s = document.getElementById("status");
+    s.textContent = "To makieta, więc nic nie zostało wysłane.";
+    s.hidden = false;
+  });
+
+  // Podświetlenie bieżącej sekcji w menu
+  var linki = document.querySelectorAll(".menu a");
+  if ("IntersectionObserver" in window) {
+    var obs = new IntersectionObserver(function (wpisy) {
+      wpisy.forEach(function (w) {
+        if (w.isIntersecting) linki.forEach(function (l) { l.setAttribute("aria-current", String(l.getAttribute("href") === "#" + w.target.id)); });
+      });
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    linki.forEach(function (l) { var s = document.querySelector(l.getAttribute("href")); if (s) obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
